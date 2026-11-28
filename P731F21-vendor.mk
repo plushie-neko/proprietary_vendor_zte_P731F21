@@ -593,10 +593,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so \
     vendor/zte/P731F21/proprietary/vendor/media/audio_sample.pcm:$(TARGET_COPY_OUT_VENDOR)/media/audio_sample.pcm \
     vendor/zte/P731F21/proprietary/vendor/media/engtest_sample.pcm:$(TARGET_COPY_OUT_VENDOR)/media/engtest_sample.pcm \
-    vendor/zte/P731F21/proprietary/vendor/odm/etc/NOTICE.xml.gz:$(TARGET_COPY_OUT_VENDOR)/odm/etc/NOTICE.xml.gz \
-    vendor/zte/P731F21/proprietary/vendor/odm/etc/build.prop:$(TARGET_COPY_OUT_VENDOR)/odm/etc/build.prop \
-    vendor/zte/P731F21/proprietary/vendor/odm/etc/group:$(TARGET_COPY_OUT_VENDOR)/odm/etc/group \
-    vendor/zte/P731F21/proprietary/vendor/odm/etc/passwd:$(TARGET_COPY_OUT_VENDOR)/odm/etc/passwd \
     vendor/zte/P731F21/proprietary/vendor/usr/idc/adaptive_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/adaptive_ts.idc \
     vendor/zte/P731F21/proprietary/vendor/usr/idc/focaltech_ats.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/focaltech_ats.idc \
     vendor/zte/P731F21/proprietary/vendor/usr/idc/focaltech_spi_ts.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/focaltech_spi_ts.idc \
