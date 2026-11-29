@@ -21,12 +21,10 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/urild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/urild \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.boot@1.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.boot@1.1-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.broadcastradio@2.0-service-lazy:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.broadcastradio@2.0-service-lazy \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.combined@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.combined@1.0-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.connmgr@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.connmgr@1.0-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.gnss@2.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.gnss@2.1-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.network@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.network@1.0-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.sprd.hardware.wcn@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.sprd.hardware.wcn@1.0-service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/vendor.unisoc.hardware.power-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/vendor.unisoc.hardware.power-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/wpa_supplicant:$(TARGET_COPY_OUT_VENDOR)/bin/hw/wpa_supplicant \
     vendor/zte/P731F21/proprietary/vendor/bin/json1_default.json:$(TARGET_COPY_OUT_VENDOR)/bin/json1_default.json \
     vendor/zte/P731F21/proprietary/vendor/bin/modem_control:$(TARGET_COPY_OUT_VENDOR)/bin/modem_control \
@@ -94,9 +92,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/etc/parameter-framework/Structure/Policy/PolicySubsystem-CommonTypes.xml:$(TARGET_COPY_OUT_VENDOR)/etc/parameter-framework/Structure/Policy/PolicySubsystem-CommonTypes.xml \
     vendor/zte/P731F21/proprietary/vendor/etc/parameter-framework/Structure/Policy/PolicySubsystem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/parameter-framework/Structure/Policy/PolicySubsystem.xml \
     vendor/zte/P731F21/proprietary/vendor/etc/parameter-framework/Structure/Policy/ProductStrategies.xml:$(TARGET_COPY_OUT_VENDOR)/etc/parameter-framework/Structure/Policy/ProductStrategies.xml \
-    vendor/zte/P731F21/proprietary/vendor/etc/power_resource_file_info.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_resource_file_info.xml \
-    vendor/zte/P731F21/proprietary/vendor/etc/power_scene_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_config.xml \
-    vendor/zte/P731F21/proprietary/vendor/etc/power_scene_id_define.txt:$(TARGET_COPY_OUT_VENDOR)/etc/power_scene_id_define.txt \
     vendor/zte/P731F21/proprietary/vendor/etc/primary_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/primary_audio_policy_configuration.xml \
     vendor/zte/P731F21/proprietary/vendor/etc/primary_audio_policy_configuration_smart_pa.xml:$(TARGET_COPY_OUT_VENDOR)/etc/primary_audio_policy_configuration_smart_pa.xml \
     vendor/zte/P731F21/proprietary/vendor/etc/public.libraries.txt:$(TARGET_COPY_OUT_VENDOR)/etc/public.libraries.txt \
@@ -156,7 +151,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/egl/libGLES_mali.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLES_mali.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.broadcastradio@1.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.memtrack@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.memtrack@1.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.primary.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.primary.sp7731e.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/bootctrl.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/bootctrl.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/camera.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.sp7731e.so \
@@ -167,19 +161,13 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/gsp.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/gsp.sp7731e.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/hwcomposer.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/hwcomposer.sp7731e.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/local_time.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/local_time.default.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/memtrack.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/memtrack.sp7731e.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/power.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/power.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/sensors.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/sensors.sp7731e.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/thermal.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/thermal.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/unisoc.bootctrl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/unisoc.bootctrl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.boot@1.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.boot@1.1-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.connmgr@1.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.gnss@2.1-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.gnss@2.1-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.network@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.network@1.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.thermal@2.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/vendor.sprd.hardware.wcn@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vendor.sprd.hardware.wcn@1.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/vibrator.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vibrator.default.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/vibrator.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/vibrator.sp7731e.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libAudioCustomMmi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libAudioCustomMmi.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libBokeh2Frames.so:$(TARGET_COPY_OUT_VENDOR)/lib/libBokeh2Frames.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libFMHalSource.so:$(TARGET_COPY_OUT_VENDOR)/lib/libFMHalSource.so \
@@ -428,7 +416,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/mediacas/libclearkeycasplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediacas/libclearkeycasplugin.so \
     vendor/zte/P731F21/proprietary/vendor/lib/mediadrm/libdrmclearkeyplugin.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libdrmclearkeyplugin.so \
     vendor/zte/P731F21/proprietary/vendor/lib/mediadrm/libwvdrmengine.so:$(TARGET_COPY_OUT_VENDOR)/lib/mediadrm/libwvdrmengine.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/power.sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/power.sprd.so \
     vendor/zte/P731F21/proprietary/vendor/lib/soundfx/libaudiopreprocessing.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libaudiopreprocessing.so \
     vendor/zte/P731F21/proprietary/vendor/lib/soundfx/libbundlewrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libbundlewrapper.so \
     vendor/zte/P731F21/proprietary/vendor/lib/soundfx/libdownmix.so:$(TARGET_COPY_OUT_VENDOR)/lib/soundfx/libdownmix.so \
@@ -445,7 +432,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.sprd.hardware.radio.ims@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.sprd.hardware.radio.ims@1.0.so \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.sprd.hardware.radio@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.sprd.hardware.radio@1.0.so \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.sprd.hardware.thermal@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.sprd.hardware.thermal@1.0.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/vendor.sprd.hardware.thermal@2.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.sprd.hardware.thermal@2.0.so \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.sprd.hardware.wcn@1.0.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.sprd.hardware.wcn@1.0.so \
     vendor/zte/P731F21/proprietary/vendor/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so:$(TARGET_COPY_OUT_VENDOR)/lib/vendor.unisoc.hardware.power-V1-ndk_platform.so \
     vendor/zte/P731F21/proprietary/vendor/media/audio_sample.pcm:$(TARGET_COPY_OUT_VENDOR)/media/audio_sample.pcm \
