@@ -11,21 +11,11 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/bin/cp_diskserver:$(TARGET_COPY_OUT_VENDOR)/bin/cp_diskserver \
     vendor/zte/P731F21/proprietary/vendor/bin/gpsd:$(TARGET_COPY_OUT_VENDOR)/bin/gpsd \
     vendor/zte/P731F21/proprietary/vendor/bin/hal.json:$(TARGET_COPY_OUT_VENDOR)/bin/hal.json \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.audio.service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.audio.service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.bluetooth@1.1-service.unisoc:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.bluetooth@1.1-service.unisoc \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.camera.provider@2.4-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.camera.provider@2.4-service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.cas@1.2-service-lazy:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.cas@1.2-service-lazy \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.drm@1.3-service-lazy.clearkey:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.drm@1.3-service-lazy.clearkey \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.drm@1.3-service-lazy.widevine:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.drm@1.3-service-lazy.widevine \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.gatekeeper@1.0-service.trusty:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.gatekeeper@1.0-service.trusty \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.graphics.allocator@2.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.allocator@2.0-service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.graphics.composer@2.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.graphics.composer@2.1-service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.health@2.1-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.health@2.1-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.keymaster@4.1-unisoc.service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.keymaster@4.1-unisoc.service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.media.omx@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.media.omx@1.0-service \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.power.stats@1.0-service.mock:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.power.stats@1.0-service.mock \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.rebootescrow-service.default:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.rebootescrow-service.default \
-    vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.sensors@1.0-service:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.sensors@1.0-service \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/android.hardware.wifi@1.0-service-lazy:$(TARGET_COPY_OUT_VENDOR)/bin/hw/android.hardware.wifi@1.0-service-lazy \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/hostapd:$(TARGET_COPY_OUT_VENDOR)/bin/hw/hostapd \
     vendor/zte/P731F21/proprietary/vendor/bin/hw/urild:$(TARGET_COPY_OUT_VENDOR)/bin/hw/urild \
@@ -113,122 +103,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/etc/r_submix_audio_policy_configuration.xml:$(TARGET_COPY_OUT_VENDOR)/etc/r_submix_audio_policy_configuration.xml \
     vendor/zte/P731F21/proprietary/vendor/etc/record_tone_1.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/record_tone_1.pcm \
     vendor/zte/P731F21/proprietary/vendor/etc/record_tone_2.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/record_tone_2.pcm \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/colon_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/colon_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/colon_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/colon_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/colon_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/colon_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/colon_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/colon_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/colon_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/colon_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_1_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_1_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_1_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_1_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_1_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_1_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_1_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_1_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_1_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_1_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_2_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_2_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_2_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_2_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_2_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_2_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_2_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_2_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_2_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_2_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_3_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_3_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_3_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_3_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_3_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_3_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_3_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_3_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/error_3_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/error_3_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate0_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate0_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate1_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate1_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate2_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate2_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate3_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate3_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate4_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate4_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate5_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate5_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/indeterminate6_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/indeterminate6_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_0_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_0_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_0_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_0_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_0_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_0_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_0_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_0_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_0_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_0_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_1_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_1_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_1_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_1_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_1_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_1_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_1_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_1_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_1_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_1_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_2_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_2_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_2_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_2_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_2_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_2_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_2_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_2_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_3_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_3_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_3_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_3_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_3_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_3_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_3_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_3_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_3_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_3_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_4_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_4_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_4_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_4_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_4_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_4_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_4_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_4_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_4_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_4_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_5_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_5_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_5_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_5_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_5_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_5_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_5_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_5_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_5_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_5_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_6_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_6_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_6_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_6_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_6_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_6_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_6_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_6_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_6_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_6_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_7_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_7_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_7_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_7_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_7_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_7_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_7_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_7_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_7_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_7_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_8_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_8_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_8_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_8_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_8_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_8_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_8_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_8_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_8_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_8_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_9_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_9_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_9_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_9_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_9_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_9_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_9_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_9_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_9_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_9_720X1280.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_percent_1080X1920.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_percent_1080X1920.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_percent_1440X2560.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_percent_1440X2560.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_percent_360X640.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_percent_360X640.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_percent_480X800.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_percent_480X800.png \
-    vendor/zte/P731F21/proprietary/vendor/etc/res/images/number_percent_720X1280.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/number_percent_720X1280.png \
     vendor/zte/P731F21/proprietary/vendor/etc/rx_data.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/rx_data.pcm \
     vendor/zte/P731F21/proprietary/vendor/etc/scenario.conf:$(TARGET_COPY_OUT_VENDOR)/etc/scenario.conf \
     vendor/zte/P731F21/proprietary/vendor/etc/seccomp_policy/mediaextractor.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/mediaextractor.policy \
@@ -279,24 +153,11 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@3.5-external-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.5-external-impl-sprd.so \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@3.5-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.5-impl-sprd.so \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@3.6-external-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.6-external-impl-sprd.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/drm-vts-test-libs/libvtswidevine.so:$(TARGET_COPY_OUT_VENDOR)/lib/drm-vts-test-libs/libvtswidevine.so \
     vendor/zte/P731F21/proprietary/vendor/lib/egl/libGLES_mali.so:$(TARGET_COPY_OUT_VENDOR)/lib/egl/libGLES_mali.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.audio.effect@6.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.audio.effect@6.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.audio@6.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.audio@6.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.bluetooth.audio@2.0-impl-unisoc.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.bluetooth.audio@2.0-impl-unisoc.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.broadcastradio@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.broadcastradio@1.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.camera.provider@2.4-impl-sprd.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.graphics.allocator@2.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.allocator@2.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.graphics.mapper@2.0-impl-2.1.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.health@2.0-impl-2.1.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.health@2.0-impl-2.1.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.memtrack@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.memtrack@1.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.renderscript@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.renderscript@1.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/android.hardware.sensors@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/android.hardware.sensors@1.0-impl.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.bluetooth.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.bluetooth.default.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.primary.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.primary.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.primary.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.primary.sp7731e.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.r_submix.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.r_submix.default.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/hw/audio.usb.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/audio.usb.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/bootctrl.default.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/bootctrl.default.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/camera.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/camera.sp7731e.so \
     vendor/zte/P731F21/proprietary/vendor/lib/hw/dpu.sp7731e.so:$(TARGET_COPY_OUT_VENDOR)/lib/hw/dpu.sp7731e.so \
@@ -337,7 +198,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libTfliteWrapper.so:$(TARGET_COPY_OUT_VENDOR)/lib/libTfliteWrapper.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libXMPCore.so:$(TARGET_COPY_OUT_VENDOR)/lib/libXMPCore.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libXMPFiles.so:$(TARGET_COPY_OUT_VENDOR)/lib/libXMPFiles.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/lib_factorytest_ft2.so:$(TARGET_COPY_OUT_VENDOR)/lib/lib_factorytest_ft2.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libae.so:$(TARGET_COPY_OUT_VENDOR)/lib/libae.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libae3.x.so:$(TARGET_COPY_OUT_VENDOR)/lib/libae3.x.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libalsa_utils.so:$(TARGET_COPY_OUT_VENDOR)/lib/libalsa_utils.so \
@@ -356,7 +216,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libavutil-56.so:$(TARGET_COPY_OUT_VENDOR)/lib/libavutil-56.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libawb.so:$(TARGET_COPY_OUT_VENDOR)/lib/libawb.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libawb1.so:$(TARGET_COPY_OUT_VENDOR)/lib/libawb1.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libbluetooth_audio_session_unisoc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbluetooth_audio_session_unisoc.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libbokeh_gaussian.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbokeh_gaussian.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libbokeh_gaussian_adapter.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbokeh_gaussian_adapter.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libbokeh_gaussian_cap.so:$(TARGET_COPY_OUT_VENDOR)/lib/libbokeh_gaussian_cap.so \
@@ -390,8 +249,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffectsconfig.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libeng_tok.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeng_tok.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libengbt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libengbt.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libengpc_adapt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libengpc_adapt.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libengpcctl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libengpcctl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libfacepose.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfacepose.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libflash.so:$(TARGET_COPY_OUT_VENDOR)/lib/libflash.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libframework.so:$(TARGET_COPY_OUT_VENDOR)/lib/libframework.so \
