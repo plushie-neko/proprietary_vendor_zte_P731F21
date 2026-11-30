@@ -134,12 +134,8 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/firmware/chsc_ctp_fw_YKL_SAIHUA_6440.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/chsc_ctp_fw_YKL_SAIHUA_6440.bin \
     vendor/zte/P731F21/proprietary/vendor/firmware/chsc_ctp_fw_YKL_YUYE.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/chsc_ctp_fw_YKL_YUYE.bin \
     vendor/zte/P731F21/proprietary/vendor/firmware/chsc_ctp_fw_huaxingda_26.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/chsc_ctp_fw_huaxingda_26.bin \
-    vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.audio.common-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common-util.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.audio.common@5.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@5.0-util.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.audio.common@6.0-util.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.audio.common@6.0-util.so \
     vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.camera.provider@2.4-external-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.camera.provider@2.4-external-sprd.so \
     vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.camera.provider@2.4-legacy-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.camera.provider@2.4-legacy-sprd.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/android.hardware.graphics.composer@2.1-resources.so:$(TARGET_COPY_OUT_VENDOR)/lib/android.hardware.graphics.composer@2.1-resources.so \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@1.0-impl.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@1.0-impl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@3.2-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.2-impl-sprd.so \
     vendor/zte/P731F21/proprietary/vendor/lib/camera.device@3.3-impl-sprd.so:$(TARGET_COPY_OUT_VENDOR)/lib/camera.device@3.3-impl-sprd.so \
@@ -194,7 +190,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libatci.so:$(TARGET_COPY_OUT_VENDOR)/lib/libatci.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libatm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libatm.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libaudiodump.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiodump.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libaudiofoundation.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiofoundation.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libaudiomiscctl.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudiomiscctl.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libaudionpi.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudionpi.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libaudionpinv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libaudionpinv.so \
@@ -233,8 +228,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libdrm.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdrm.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libdumpcommon.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdumpcommon.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libdumpdata.so:$(TARGET_COPY_OUT_VENDOR)/lib/libdumpdata.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libeffects.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffects.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libeffectsconfig.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeffectsconfig.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libeng_tok.so:$(TARGET_COPY_OUT_VENDOR)/lib/libeng_tok.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libengbt.so:$(TARGET_COPY_OUT_VENDOR)/lib/libengbt.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libfacepose.so:$(TARGET_COPY_OUT_VENDOR)/lib/libfacepose.so \
@@ -244,8 +237,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libhdr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhdr.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libhidltransport.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhidltransport.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libhwbinder.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwbinder.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libhwc2on1adapter.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwc2on1adapter.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libhwc2onfbadapter.so:$(TARGET_COPY_OUT_VENDOR)/lib/libhwc2onfbadapter.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libimpl-ril.so:$(TARGET_COPY_OUT_VENDOR)/lib/libimpl-ril.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libinfo.so:$(TARGET_COPY_OUT_VENDOR)/lib/libinfo.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libinterface.so:$(TARGET_COPY_OUT_VENDOR)/lib/libinterface.so \
@@ -275,7 +266,6 @@ PRODUCT_COPY_FILES += \
     vendor/zte/P731F21/proprietary/vendor/lib/libmemion.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmemion.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libmfnr.so:$(TARGET_COPY_OUT_VENDOR)/lib/libmfnr.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libnavcore.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnavcore.so \
-    vendor/zte/P731F21/proprietary/vendor/lib/libnbaio_mono.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnbaio_mono.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libnpi_rtc.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnpi_rtc.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libnpipropsrv.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnpipropsrv.so \
     vendor/zte/P731F21/proprietary/vendor/lib/libnvexchange.so:$(TARGET_COPY_OUT_VENDOR)/lib/libnvexchange.so \
